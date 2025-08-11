@@ -1,0 +1,126 @@
+.reg-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6dd5ed 0%, #2193b0 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.reg-card {
+  background: rgba(255,255,255,0.95);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+  padding: 2.5rem 2rem;
+  width: 100%;
+  max-width: 400px;
+  margin: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  animation: popIn 0.7s;
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.reg-title {
+  text-align: center;
+  color: #2193b0;
+  font-family: 'Segoe UI', sans-serif;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+
+.reg-field label {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 0.3rem;
+  display: block;
+}
+
+.reg-field input[type="text"],
+.reg-field input[type="email"],
+.reg-field input[type="password"],
+.reg-field select {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1.5px solid #6dd5ed;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  background: #f0faff;
+  transition: border 0.2s;
+}
+
+.reg-field input:focus,
+.reg-field select:focus {
+  border-color: #2193b0;
+}
+
+.reg-radio-group {
+  display: flex;
+  gap: 1.2rem;
+  margin-top: 0.3rem;
+}
+
+.reg-checkbox {
+  display: flex;
+  align-items: center;
+}
+
+.reg-terms {
+  color: #2193b0;
+  font-weight: bold;
+}
+
+.reg-btn {
+  background: linear-gradient(90deg, #2193b0 0%, #6dd5ed 100%);
+  color: #fff;
+  border: none;
+  padding: 0.8rem 0;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background 0.3s, transform 0.2s;
+  box-shadow: 0 2px 8px rgba(33, 147, 176, 0.15);
+}
+
+.reg-btn:hover {
+  background: linear-gradient(90deg, #6dd5ed 0%, #2193b0 100%);
+  transform: translateY(-2px) scale(1.03);
+}
+
+.reg-error {
+  color: #e74c3c;
+  font-size: 0.92rem;
+  margin-top: 0.2rem;
+  display: block;
+}
+
+.reg-success {
+  margin-top: 1rem;
+  color: #27ae60;
+  font-weight: 600;
+  text-align: center;
+  background: #eafaf1;
+  border-radius: 8px;
+  padding: 0.7rem 0;
+  animation: fadeIn 0.7s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .reg-card {
+    padding: 1.2rem 0.5rem;
+    max-width: 98vw;
+  }
+}
